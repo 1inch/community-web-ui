@@ -27,8 +27,13 @@
     {
       "at": "2026-12-08T04:32:10.832Z",
       "boundary": "plan v3: PR #57 open, c2 sequenced after it as a four-pin diff",
+      "commit": "4bad4514d0f2574f5f8714509aac7f8c65df7637"
+    },
+    {
+      "at": "2026-12-08T04:46:23.970Z",
+      "boundary": "plan review passed (agent-4): AC-1..AC-4 traced to S-1..S-3, steps buildable; c1 #57 merged, implementation next",
       "commit": ""
     }
   ],
-  "updatedAt": "2026-12-08T04:32:10.833Z"
+  "updatedAt": "2026-12-08T04:46:23.971Z"
 }
