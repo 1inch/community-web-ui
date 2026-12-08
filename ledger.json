@@ -22,8 +22,13 @@
     {
       "at": "2026-12-08T04:30:38.302Z",
       "boundary": "plan v2: c1 overlapping 0.8.3 pin folded; c2 sequenced after c1",
+      "commit": "16424a0ab703e09b0accb349a083e095b93d18d4"
+    },
+    {
+      "at": "2026-12-08T04:32:10.832Z",
+      "boundary": "plan v3: PR #57 open, c2 sequenced after it as a four-pin diff",
       "commit": ""
     }
   ],
-  "updatedAt": "2026-12-08T04:30:38.303Z"
+  "updatedAt": "2026-12-08T04:32:10.833Z"
 }

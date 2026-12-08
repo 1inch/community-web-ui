@@ -11,9 +11,9 @@ Plan: the blueprint comment on the ticket (`planVersion` below). This file holds
 - returnPass: plan-approval v1
 - headSha: none (card/c2 is at base 7344c76 with no commits)
 - surveySha: 7344c76
-- planVersion: v2 · DAPP-11286 comment 154782 (https://1inch.atlassian.net/browse/DAPP-11286?focusedCommentId=154782)
+- planVersion: v3 · DAPP-11286 comment 154782 (https://1inch.atlassian.net/browse/DAPP-11286?focusedCommentId=154782)
 - acHash: 2e59c086a488
-- updatedAt: 2026-12-08T04:31:40Z
+- updatedAt: 2026-12-08T04:34:00Z
 
 ## AC SNAPSHOT
 
@@ -46,3 +46,4 @@ none
 - 2026-12-08T04:28:19Z · ticket · record initialized · 7344c76
 - 2026-12-08T04:29:30Z · plan · ACs written to the Bug team body, plan v1 posted (comment 154782), card c2 in plan-review; probe evidence in delivery/c2/probe-* proves S-1/S-2 feasible · 7344c76
 - 2026-12-08T04:31:40Z · plan · v2: c1 moved to implementation with the same websocket-driver 0.8.3 pin; In flight/approach/S-1 revised (c2 lands after c1 as a four-pin diff), comment updated in place; awaiting approval · 7344c76
+- 2026-12-08T04:34:00Z · plan · v3: c1 opened PR #57 (product-review); In flight names #57 and the four-pin sequence; pnpm-10.x runtime note relaxed; comment updated in place · 7344c76
