@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "delivery",
+  "ticket": "DAPP-11286",
+  "createdAt": "2026-12-08T04:28:19.587Z",
+  "params": {
+    "deliveryBase": "main",
+    "recordDir": "/Users/antonli/dsh-projects/community-web/delivery/c2"
+  },
+  "stateBranch": "cursor/delivery-state-dapp-11286",
+  "checkpoints": [
+    {
+      "at": "2026-12-08T04:28:34.911Z",
+      "boundary": "plan v1 posted (comment 154782), ACs on ticket, card at plan-review",
+      "commit": ""
+    }
+  ],
+  "updatedAt": "2026-12-08T04:28:34.912Z"
+}
