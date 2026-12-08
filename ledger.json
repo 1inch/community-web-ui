@@ -12,8 +12,13 @@
     {
       "at": "2026-12-08T04:28:34.911Z",
       "boundary": "plan v1 posted (comment 154782), ACs on ticket, card at plan-review",
+      "commit": "1b8c12bf36de7a6cf3dd1b06028c7c838613c54e"
+    },
+    {
+      "at": "2026-12-08T04:29:03.471Z",
+      "boundary": "card c2 in plan-review; plan v1 + ACs recorded",
       "commit": ""
     }
   ],
-  "updatedAt": "2026-12-08T04:28:34.912Z"
+  "updatedAt": "2026-12-08T04:29:03.472Z"
 }
