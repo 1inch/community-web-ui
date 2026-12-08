@@ -17,8 +17,13 @@
     {
       "at": "2026-12-08T04:29:03.471Z",
       "boundary": "card c2 in plan-review; plan v1 + ACs recorded",
+      "commit": "2995aea0a99224b7b8496b83174450c8533f4183"
+    },
+    {
+      "at": "2026-12-08T04:30:38.302Z",
+      "boundary": "plan v2: c1 overlapping 0.8.3 pin folded; c2 sequenced after c1",
       "commit": ""
     }
   ],
-  "updatedAt": "2026-12-08T04:29:03.472Z"
+  "updatedAt": "2026-12-08T04:30:38.303Z"
 }
