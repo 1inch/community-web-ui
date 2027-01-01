@@ -1,0 +1,64 @@
+diff --git a/package.json b/package.json
+index 78defda..5e05195 100644
+--- a/package.json
++++ b/package.json
+@@ -31,7 +31,9 @@
+   "exports": {
+     ".": {
+       "types": "./dist/types/htmlminifier.d.ts",
+-      "import": "./src/htmlminifier.js"
++      "import": "./src/htmlminifier.js",
++      "require": "./src/cjs-compat.mjs",
++      "default": "./src/cjs-compat.mjs"
+     },
+     "./package.json": "./package.json"
+   },
+diff --git a/src/cjs-compat.mjs b/src/cjs-compat.mjs
+new file mode 100644
+index 0000000..7f6a213
+--- /dev/null
++++ b/src/cjs-compat.mjs
+@@ -0,0 +1,43 @@
++import {
++  countTokens,
++  getCacheStats,
++  getPreset,
++  getPresetNames,
++  minify as minifyHtml,
++  presets
++} from './htmlminifier.js';
++
++// Map renamed html-minifier-terser options so consumers (Docusaurus, html-webpack-plugin,
++// minimizer-webpack-plugin) neither warn nor silently lose those options on html-minifier 5.
++function normalizeOptions(options) {
++  if (!options || typeof options !== 'object') {
++    return options;
++  }
++  const normalized = { ...options };
++  if ('removeScriptTypeAttributes' in normalized || 'removeStyleLinkTypeAttributes' in normalized) {
++    normalized.removeDefaultTypeAttributes ??=
++      Boolean(normalized.removeScriptTypeAttributes || normalized.removeStyleLinkTypeAttributes);
++    delete normalized.removeScriptTypeAttributes;
++    delete normalized.removeStyleLinkTypeAttributes;
++  }
++  if ('sortClassName' in normalized) {
++    normalized.sortClassNames ??= normalized.sortClassName;
++    delete normalized.sortClassName;
++  }
++  return normalized;
++}
++
++function minify(value, options) {
++  return minifyHtml(value, normalizeOptions(options));
++}
++
++export { countTokens, getCacheStats, getPreset, getPresetNames, minify, presets };
++
++export default {
++  minify,
++  countTokens,
++  presets,
++  getPreset,
++  getPresetNames,
++  getCacheStats
++};
